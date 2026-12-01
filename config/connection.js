@@ -1,6 +1,6 @@
 const mongoose=require("mongoose")
 
-const local="mongodb+srv://narendracharan25753:PSua04aw4ok0ikdx@cluster0.xqwyyu9.mongodb.net/test"
+const local='mongodb://host.docker.internal:27017/doorbell'
 mongoose
   .connect(local)
   .then(() => {

@@ -32,7 +32,7 @@ const {
 const chatMessagesSchema = require("./models/userModels/chatMessagesSchema");
 
 //process.env["BASE_URL"] = "http://ec2-16-171-57-155.eu-north-1.compute.amazonaws.com:3001";
-
+console.log("MERI MONGO_URL HAI:", process.env.MONGO_URL);
 //----> Admin Routes
 app.use("/admin", adminRouter);
 
@@ -46,7 +46,7 @@ app.use(express.static("./public"));
 
 app.get("/", (req, res) => {
   console.log("i am a beautiful butterfly");
-  res.status(200).send("i am a beautiful butterfly");
+  res.status(200).send("i am a beautifuss butterflys");
 });
 
 io.on("connection", async (socket) => {
@@ -90,6 +90,6 @@ io.on("connection", async (socket) => {
   });
 });
 
-server.listen(process.env.PORT, () => {
+server.listen(process.env.PORT || 2053,'0.0.0.0', () => {
   console.log(`Server is running port no:2053`);
 });
